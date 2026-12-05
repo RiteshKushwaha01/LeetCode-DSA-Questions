@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0504-base-7](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0504-base-7) |
 | [0728-self-dividing-numbers](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0728-self-dividing-numbers) |
+| [0836-rectangle-overlap](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0908-smallest-range-i) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1492-the-kth-factor-of-n](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/1492-the-kth-factor-of-n) |
@@ -456,4 +457,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
