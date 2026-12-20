@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0682-baseball-game) |
 | [0697-degree-of-an-array](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0697-degree-of-an-array) |
 | [0860-lemonade-change](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0860-lemonade-change) |
 | [0908-smallest-range-i](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0908-smallest-range-i) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0495-teemo-attacking](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0495-teemo-attacking) |
+| [0682-baseball-game](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0682-baseball-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0155-min-stack](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0155-min-stack) |
+| [0682-baseball-game](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
