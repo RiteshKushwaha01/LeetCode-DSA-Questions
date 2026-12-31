@@ -496,4 +496,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/0836-rectangle-overlap) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/RiteshKushwaha01/LeetCode-DSA-Questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
